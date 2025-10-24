@@ -1,0 +1,1 @@
+# copilot help me bulid a smiple caculator.  at first i was borad with my question and then i got more specific with my questions. 
